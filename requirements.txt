@@ -1,0 +1,14 @@
+# requirements.txt
+
+# Data handling and numerical operations
+pandas
+numpy
+
+# Deep Learning Framework
+torch
+torchvision
+
+# Evaluation metrics
+scikit-learn
+nltk # For BLEU score (Task 7)
+
